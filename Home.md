@@ -1,6 +1,8 @@
 ## Building the site
 
 Puede construir y ejecutar el sitio localmente utilizando:
+***
+
 Construir imagen `docker build -t builder . `
 
 para lanzar el contenedor es necesario utiliza 
