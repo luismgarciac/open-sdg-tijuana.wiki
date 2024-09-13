@@ -9,4 +9,4 @@ para lanzar el contenedor es necesario utiliza
 `docker run -it -p 4000:4000 builder /bin/bash`
 
 Dentro del contenedor para construir y ejecutar la página usar:
-dentro del contenedor `make serve`
+dentro del contenedor `make local`
