@@ -10,3 +10,6 @@ para lanzar el contenedor es necesario utiliza
 
 Dentro del contenedor para construir y ejecutar la página usar:
 dentro del contenedor `make local`
+
+iniciado en:
+`http://localhost:4000`
